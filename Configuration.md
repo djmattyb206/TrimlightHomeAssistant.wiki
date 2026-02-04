@@ -1,5 +1,3 @@
-# Configuration
-
 ## Required fields
 When adding the integration, Home Assistant will ask for:
 
