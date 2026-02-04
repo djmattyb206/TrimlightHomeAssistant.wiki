@@ -1,5 +1,3 @@
-# Development
-
 ## Project structure
 
 ```
