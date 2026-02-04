@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Setup fails ("Check the logs")
 Check **Settings → System → Logs** for `trimlight`.
 
