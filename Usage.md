@@ -1,5 +1,3 @@
-# Usage
-
 Once installed, the integration provides these entities:
 
 - `light.trimlight`  
